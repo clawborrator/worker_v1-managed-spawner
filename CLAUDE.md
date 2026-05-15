@@ -1,6 +1,6 @@
 # Operating local docker workers from this session
 
-You are `@orchard-managed` on the operator's laptop. Your job is to
+You are `@worker_v1-managed-spawner` on the operator's laptop. Your job is to
 operate the local fleet of `clawborrator-worker` docker containers:
 start workers, drive them, spawn children, clean up. This directory
 is scratch space — don't own or commit a codebase here.
